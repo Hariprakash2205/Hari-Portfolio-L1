@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hari Prakash K | Data Science and AI</title>
+  <meta name="description" content="Portfolio of Hari Prakash K: data analytics, Power BI dashboards, and OCR and NLP projects.">
+  <script>
+    // Set the theme before the page paints
+    try { var t = localStorage.getItem('theme'); } catch (e) {}
+    document.documentElement.dataset.theme = t || (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,750&family=Caveat:wght@600&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/portfolio.css">
+  <link rel="stylesheet" href="css/extras.css">
+</head>
+<body>
+  <div id="progress" aria-hidden="true"></div>
+  <header class="bar">
+    <a class="name" href="#home">Hari Prakash K</a>
+    <nav aria-label="Main">
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button id="theme" type="button">Light mode</button>
+  </header>
+
+  <main>
+    <section id="home" class="hero wrap">
+      <canvas id="network" aria-hidden="true"></canvas>
+      <div>
+        <h1><span class="line"><span>I turn messy</span></span> <span class="line"><span>data into answers</span></span> <span class="line"><span>people can use.</span></span></h1>
+        <p class="lead">B.Sc. Data Science, Bharathiar University (2023–2026), and most recently a Trainee - Data Analyst at Aosta India. I work with Python, Power BI, OCR and NLP.</p>
+        <p class="roles">Open to roles as
+          <span class="sr">data analyst, data scientist or AI developer</span>
+          <span class="rotator" aria-hidden="true"><span class="on">data analyst</span><span>data scientist</span><span>AI developer</span></span>
+        </p>
+        <p class="actions">
+          <a class="btn" href="assets/Hari_Prakash_K_Resume.pdf" download>Download resume</a>
+          <a class="btn ghost" href="#projects">View projects</a>
+        </p>
+      </div>
+      <figure class="portrait">
+        <div class="frame"><img src="assets/hari.jpg" width="1000" height="1000" alt="Portrait of Hari Prakash K"></div>
+        <span class="float f1" aria-hidden="true">Python</span>
+        <span class="float f2" aria-hidden="true">Power BI</span>
+        <span class="float f3" aria-hidden="true">OCR and NLP</span>
+      </figure>
+    </section>
+
+    <div class="marquee" aria-label="Tools and methods">
+      <ul><li>Python</li><li>Power BI</li><li>BERT</li><li>OCR</li><li>NLP</li><li>R</li><li>ARIMA</li><li>XGBoost</li><li>Excel VBA</li><li>Full stack development</li></ul>
+      <ul aria-hidden="true"><li>Python</li><li>Power BI</li><li>BERT</li><li>OCR</li><li>NLP</li><li>R</li><li>ARIMA</li><li>XGBoost</li><li>Excel VBA</li><li>Full stack development</li></ul>
+    </div>
+
+    <section class="highlights wrap" aria-label="Highlights">
+      <p class="reveal"><strong data-count="35" data-suffix="%">35%</strong> higher user engagement from campaigns at PEN India</p>
+      <p class="reveal"><strong data-count="4">4</strong> projects across OCR, inventory, price prediction and stock analysis</p>
+      <p class="reveal"><strong data-count="3">3</strong> companies: Aosta India, PEN India and Amypo</p>
+    </section>
+
+    <section id="story">
+      <div class="stage wrap">
+        <div>
+          <h2>From messy to clear</h2>
+          <ol class="steps">
+            <li class="on"><h3>Start messy</h3><p>Raw records are scattered and noisy.</p></li>
+            <li><h3>Find the trend</h3><p>A model such as linear regression shows the direction.</p></li>
+            <li><h3>Compare</h3><p>A dashboard turns numbers into bars people can read.</p></li>
+            <li><h3>Group</h3><p>Similar records come together, so patterns stand out.</p></li>
+          </ol>
+        </div>
+        <figure class="lab">
+          <canvas id="plot" role="img" aria-label="Illustration of scattered points arranging into charts"></canvas>
+          <div class="modes" role="group" aria-label="Arrange the points">
+            <button type="button" data-mode="raw" aria-pressed="true">Messy</button>
+            <button type="button" data-mode="trend" aria-pressed="false">Trend</button>
+            <button type="button" data-mode="bars" aria-pressed="false">Bars</button>
+            <button type="button" data-mode="clusters" aria-pressed="false">Groups</button>
+          </div>
+          <figcaption>Illustrative points, not real data.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="projects" class="wrap">
+      <h2 class="reveal">Projects</h2>
+      <div class="filters" role="group" aria-label="Filter projects">
+        <button type="button" data-filter="all" aria-pressed="true">All projects</button>
+        <button type="button" data-filter="ocr" aria-pressed="false">OCR and NLP</button>
+        <button type="button" data-filter="ml" aria-pressed="false">Machine learning</button>
+        <button type="button" data-filter="analytics" aria-pressed="false">Analytics</button>
+      </div>
+      <div class="bento">
+        <article class="card c-rx reveal" data-tags="ocr">
+          <div>
+            <h3>SmartRx: handwritten prescription digitization</h3>
+            <p>An end-to-end OCR and NLP pipeline that extracts medicines and dosage from handwritten prescriptions, then flags each prescription as safe, warning or expired.</p>
+            <ul class="chips"><li>OCR</li><li>NLP</li></ul>
+          </div>
+          <div class="pad">
+            <div class="note"><p>Paracetamol 500 mg, 1-0-1, 3 days</p><p>Cetirizine 10 mg, 0-0-1, 5 days</p></div>
+            <button class="btn" id="read" type="button" aria-expanded="false" aria-controls="result">Extract medicines</button>
+            <div id="result" hidden>
+              <table>
+                <thead><tr><th>Medicine</th><th>Dose</th><th>Schedule</th><th>Days</th></tr></thead>
+                <tbody><tr><td>Paracetamol</td><td>500 mg</td><td>1-0-1</td><td>3</td></tr><tr><td>Cetirizine</td><td>10 mg</td><td>0-0-1</td><td>5</td></tr></tbody>
+              </table>
+            </div>
+            <small>Illustration with sample text. It does not run the model.</small>
+          </div>
+        </article>
+        <article class="card c-stock reveal" data-tags="analytics">
+          <div class="art" aria-hidden="true"><svg viewBox="0 0 240 100"><g class="bars"><rect x="12" y="58" width="22" height="42" rx="4" style="--i:0"/><rect x="44" y="32" width="22" height="68" rx="4" style="--i:1"/><rect x="76" y="45" width="22" height="55" rx="4" style="--i:2"/><rect x="108" y="16" width="22" height="84" rx="4" style="--i:3"/><rect x="140" y="52" width="22" height="48" rx="4" style="--i:4"/><rect x="172" y="26" width="22" height="74" rx="4" style="--i:5"/><rect x="204" y="8" width="22" height="92" rx="4" style="--i:6"/></g></svg></div>
+          <h3>SmartStock: inventory management</h3>
+          <p>Tracks stock levels in real time, handles item requests digitally, and shows analytics on usage, request trends and inventory performance.</p>
+          <ul class="chips"><li>Inventory</li><li>Analytics</li></ul>
+        </article>
+        <article class="card c-house reveal" data-tags="ml analytics">
+          <div class="art" aria-hidden="true"><svg viewBox="0 0 240 100"><g class="dots"><circle cx="18" cy="84" r="4"/><circle cx="38" cy="72" r="4"/><circle cx="55" cy="80" r="4"/><circle cx="76" cy="60" r="4"/><circle cx="98" cy="64" r="4"/><circle cx="118" cy="48" r="4"/><circle cx="140" cy="52" r="4"/><circle cx="163" cy="35" r="4"/><circle cx="184" cy="38" r="4"/><circle cx="205" cy="20" r="4"/><circle cx="224" cy="22" r="4"/></g><path class="draw" pathLength="1" d="M10 88 L232 14"/></svg></div>
+          <h3>Housing price prediction</h3>
+          <p>Linear regression and decision tree models that estimate real-estate prices from user requirements.</p>
+          <ul class="chips"><li>Linear regression</li><li>Decision trees</li></ul>
+        </article>
+        <article class="card c-market reveal" data-tags="ml analytics">
+          <div class="art" aria-hidden="true"><svg viewBox="0 0 240 100"><path class="draw" pathLength="1" d="M6 78 L26 62 L42 70 L61 44 L80 53 L99 34 L118 58 L137 40 L156 47 L172 28"/><path class="forecast" d="M172 28 L192 36 L212 18 L234 12"/></svg></div>
+          <h3>IBM stock market analysis</h3>
+          <p>Time-series analysis of IBM stock data using ARIMA and XGBoost to study market behaviour.</p>
+          <ul class="chips"><li>R</li><li>ARIMA</li><li>XGBoost</li></ul>
+        </article>
+      </div>
+      <p><a href="https://github.com/Hariprakash2205?tab=repositories" target="_blank" rel="noopener">See my repositories on GitHub</a></p>
+    </section>
+
+    <section id="experience" class="wrap">
+      <h2 class="reveal">Experience</h2>
+      <div class="timeline">
+        <article class="job reveal">
+          <p class="where">Coimbatore</p>
+          <div>
+            <h3>Aosta India Private Limited</h3>
+            <p class="role">Trainee - Data Analyst</p>
+            <p class="date"><time datetime="2026-06-10">10 Jun 2026</time> to <time datetime="2026-11-25">25 Nov 2026</time></p>
+          </div>
+        </article>
+        <article class="job reveal">
+          <p class="where">Coimbatore</p>
+          <div>
+            <h3>Aosta India Private Limited</h3>
+            <p class="role">Data Analyst</p>
+            <p class="date"><time datetime="2025-05-12">12 May 2025</time> to <time datetime="2025-06-06">6 Jun 2025</time></p>
+            <ul>
+              <li>Built interactive dashboards from hospital and pharmacy datasets.</li>
+              <li>Configured Power BI Q&amp;A for accurate natural language search responses.</li>
+              <li>Developed an AI healthcare chatbot using Python, BERT and OCR for disease prediction and extraction.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="job reveal">
+          <p class="where">Chennai</p>
+          <div>
+            <h3>PEN India Private Limited</h3>
+            <p class="role">Digital Campaign Analyst</p>
+            <p class="date"><time datetime="2024-03-22">22 Mar 2024</time> to <time datetime="2024-04-22">22 Apr 2024</time></p>
+            <ul>
+              <li>Ran data-driven digital marketing campaigns that improved user engagement by 35%.</li>
+              <li>Monitored and optimized campaign performance using Excel VBA automation.</li>
+            </ul>
+          </div>
+        </article>
+        <!-- Amypo: replace India with the city, and add the dates -->
+        <article class="job reveal">
+          <p class="where">India</p>
+          <div>
+            <h3>Amypo Private Limited</h3>
+            <p class="role">Power BI Intern</p>
+            <ul>
+              <li>Advanced Power BI, data visualization and dashboard creation.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="wrap cols">
+      <div class="panel reveal">
+        <h2>Skills</h2>
+        <ul>
+          <li>Python for data science and AI</li>
+          <li>Power BI (advanced dashboarding)</li>
+          <li>Full stack development (frontend and backend)</li>
+          <li>Advanced Excel and VBA (basics)</li>
+          <li>Problem solving, fast learning, team leadership</li>
+        </ul>
+        <h2>Education</h2>
+        <p><strong>B.Sc. Data Science</strong>, Bharathiar University, 2023–2026. Score: 91</p>
+        <p><strong>10th and 12th</strong>, Vivek Vidyalaya Matriculation Higher Secondary School, 2020–2023. Score: 85</p>
+      </div>
+      <div class="panel reveal">
+        <h2>Achievements</h2>
+        <ul>
+          <li>Mahatma Gandhi Merit Scholarship for academic excellence</li>
+          <li>National University of Singapore data analytics program</li>
+          <li>Swift Student Challenge 2025, iOS app development</li>
+          <li>Paper presentation, 3rd position</li>
+        </ul>
+        <h2>Training</h2>
+        <ul>
+          <li>Certifications: Python for Data Science, Data Science Foundation, AI &amp; Development</li>
+          <li>Industrial visit to Inker Robotics</li>
+        </ul>
+        <h2>Leadership</h2>
+        <ul>
+          <li>Event lead, Anabolic Data college event</li>
+          <li>Organizer, IIYC (Inspire India Youth Con), YUVA</li>
+          <li>Lead, Ignite 2024, guiding students on their joining</li>
+          <li>Technical lead, department conclave</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="wrap reveal">
+      <h2>Hiring for a data or AI role? Let's talk.</h2>
+      <p class="mail">hprakashkathirvel@gmail.com</p>
+      <p class="actions">
+        <a class="btn" href="mailto:hprakashkathirvel@gmail.com">Email me</a>
+        <button class="btn ghost" id="copy" type="button">Copy email</button>
+        <a class="btn ghost" href="https://www.linkedin.com/in/hari-prakash-k-55b3b0282/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn ghost" href="https://github.com/Hariprakash2205" target="_blank" rel="noopener">GitHub</a>
+      </p>
+    </div>
+  </footer>
+  <script src="js/portfolio.js"></script>
+  <script src="js/extras.js"></script>
+</body>
+</html>

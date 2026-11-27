@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Job application tracker</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,750&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/tracker.css">
+</head>
+<body>
+  <header class="top wrap">
+    <a class="name" href="index.html">Hari Prakash K</a>
+    <nav><a href="index.html">Back to portfolio</a></nav>
+  </header>
+  <main class="wrap">
+    <h2>Job application tracker</h2>
+    <p>Entries are saved only in this browser. Download a backup regularly.</p>
+
+    <form id="form">
+      <label>Company <input name="company" required autocomplete="off"></label>
+      <label>Role <input name="role" required></label>
+      <label>Applied on <input name="applied" type="date" required></label>
+      <label>Status <select name="status"></select></label>
+      <label>Follow up on <input name="followUp" type="date"></label>
+      <label>Job link <input name="link" type="url" placeholder="https://"></label>
+      <label class="wide">Notes <input name="notes" placeholder="Referral, HR contact, salary, next step"></label>
+      <div class="wide actions">
+        <button class="btn" id="save">Add application</button>
+        <button class="btn ghost" type="button" id="cancel" hidden>Cancel edit</button>
+      </div>
+    </form>
+    <p id="message" role="status"></p>
+
+    <p id="summary"></p>
+    <div class="tools">
+      <label>Search <input id="search" type="search"></label>
+      <label>Show <select id="filter"><option value="">All statuses</option><option value="due">Follow-up due</option></select></label>
+      <button class="btn ghost" type="button" id="csv">Export to Excel (CSV)</button>
+      <button class="btn ghost" type="button" id="backup">Download backup</button>
+      <label class="btn ghost file">Restore backup <input id="restore" type="file" accept=".json,application/json"></label>
+    </div>
+
+    <div class="scroll">
+      <table>
+        <thead><tr><th>Company</th><th>Role</th><th>Applied</th><th>Follow up</th><th>Status</th><th>Notes</th><th>Actions</th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+    <p id="empty">No applications yet. Add the first company you applied to above.</p>
+  </main>
+  <script src="js/tracker.js"></script>
+</body>
+</html>

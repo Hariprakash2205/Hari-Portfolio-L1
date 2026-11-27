@@ -1,0 +1,41 @@
+/* Hero network background */
+.hero { position: relative; isolation: isolate; }
+#network { position: absolute; z-index: -1; top: 0; left: 50%; width: 100vw; height: 100%; translate: -50% 0; opacity: .55; pointer-events: none; }
+.hero > div { min-width: 0; }
+
+/* Rotating job titles */
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.roles { font: 500 1.35rem/1.5 var(--display); margin: 0 0 1.6rem; }
+.rotator { display: inline-grid; overflow: hidden; vertical-align: top; color: var(--accent); }
+.rotator span { grid-area: 1 / 1; opacity: 0; transform: translateY(100%); transition: transform .5s, opacity .5s; }
+.rotator span.on { opacity: 1; transform: none; }
+
+/* Colour ring turning around the photo */
+@property --spin { syntax: '<angle>'; initial-value: 0deg; inherits: false; }
+.frame { border: 0; box-shadow: 0 30px 80px rgb(0 0 0 / .28); }
+.portrait::before { content: ""; position: absolute; z-index: -1; inset: -7px; border-radius: 227px 227px 35px 35px; background: conic-gradient(from var(--spin), var(--teal), var(--accent), var(--pink), var(--teal)); animation: spin 8s linear infinite; }
+@keyframes spin { to { --spin: 360deg; } }
+
+/* Highlights */
+.highlights { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; padding-block: 4rem 0; }
+.highlights p { margin: 0; color: var(--muted); border-top: 3px solid var(--line); padding-top: 1rem; }
+.highlights strong { display: block; font: 750 clamp(3rem, 7vw, 5rem)/1 var(--display); color: var(--accent); margin-bottom: .5rem; font-variant-numeric: tabular-nums; }
+
+/* Project filter */
+.filters { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1.5rem; }
+.filters button { background: transparent; color: var(--text); border: 1px solid var(--line); border-radius: 99px; padding: .45rem 1rem; }
+.filters button[aria-pressed="true"] { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
+
+/* Theme switch circle */
+.theming::view-transition-old(root) { animation: none; }
+.theming::view-transition-new(root) { animation: circle .65s ease-in-out; }
+@keyframes circle { from { clip-path: circle(0 at var(--tx) var(--ty)); } to { clip-path: circle(150% at var(--tx) var(--ty)); } }
+
+@media (max-width: 860px) {
+  .highlights { grid-template-columns: 1fr; }
+  .portrait { order: -1; width: min(64%, 270px); }
+  .float { font-size: .78rem; padding: .3rem .7rem; }
+}
+
+/* Two matching cards share the full row */
+@media (min-width: 861px) { .bento[data-view="ml"] { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
